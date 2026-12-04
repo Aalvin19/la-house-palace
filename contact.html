@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - La House Palace</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-section { padding: 80px 20px; max-width: 800px; margin: 0 auto; }
+        .contact-section h1 { font-family: var(--font-title); font-size: 2.5rem; color: var(--bleu-nuit); margin-bottom: 20px; text-align: center; }
+        .contact-form { background: var(--blanc); padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-weight: 600; margin-bottom: 8px; color: var(--bleu-nuit); }
+        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-family: var(--font-text); }
+        .form-group textarea { height: 120px; resize: vertical; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="logo-main">La House</span>
+            <span class="logo-sub">PALACE</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Retour à l'accueil</a>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <h1>Demande de devis / Contact</h1>
+        <p style="text-align: center; color: var(--gris-texte); margin-bottom: 30px;">Une question ? Un événement à organiser ? Remplissez ce formulaire et nous vous répondrons rapidement.</p>
+        
+        <!-- On utilise Formspree (gratuit) pour envoyer les messages sur ton email -->
+        <form class="contact-form" action="https://formspree.io/f/TON_ID_FORMSPREE" method="POST">
+            <div class="form-group">
+                <label>Votre nom complet</label>
+                <input type="text" name="name" required>
+            </div>
+            <div class="form-group">
+                <label>Votre adresse e-mail</label>
+                <input type="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label>Votre numéro de téléphone (WhatsApp)</label>
+                <input type="tel" name="phone">
+            </div>
+            <div class="form-group">
+                <label>Sujet de votre demande</label>
+                <select name="sujet">
+                    <option value="reservation">Réservation de chambre</option>
+                    <option value="evenement">Organisation d'événement</option>
+                    <option value="devis">Demande de devis spécial</option>
+                    <option value="autre">Autre demande</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Votre message</label>
+                <textarea name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Envoyer ma demande</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>© 2024 La House Palace. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
