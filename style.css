@@ -359,4 +359,41 @@ body {
         max-width: 600px;
         margin: 0 auto;
     }
+/* --- ANIMATIONS & EFFETS --- */
+
+/* 1. Effet de fondu au chargement de la page */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-content, .advantage-card, .room-card, .simulator-container {
+    animation: fadeIn 1s ease-out forwards;
+}
+
+/* 2. Effet de survol sur les cartes des chambres */
+.room-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.room-card:hover {
+    transform: translateY(-8px); /* La carte monte légèrement */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15); /* L'ombre s'agrandit */
+}
+
+/* 3. Effet de survol sur les boutons */
+.btn {
+    transition: all 0.3s ease;
+}
+.btn:hover {
+    transform: scale(1.05); /* Le bouton grossit un peu */
+    filter: brightness(1.1); /* Le bouton devient un peu plus lumineux */
+}
+
+/* 4. Petite animation sur les images des chambres */
+.room-image img {
+    transition: transform 0.5s ease;
+}
+.room-card:hover .room-image img {
+    transform: scale(1.08); /* L'image zoome doucement quand on survole la carte */
+}
 }
